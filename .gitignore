@@ -1,0 +1,11 @@
+.env
+*.csv
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
+*.pyc
+
+# Raw API replies carry the token inside the `next` link. Never commit one.
+response.json
+p*.json
