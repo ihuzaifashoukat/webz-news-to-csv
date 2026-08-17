@@ -1,5 +1,7 @@
 # webz-news-to-csv
 
+[![tests](https://github.com/ihuzaifashoukat/webz-news-to-csv/actions/workflows/test.yml/badge.svg)](https://github.com/ihuzaifashoukat/webz-news-to-csv/actions/workflows/test.yml)
+
 Search the [Webz.io News Search API](https://docs.tools.webz.io/docs/webz/news-search) from a terminal and save the articles as a CSV.
 
 One file, one dependency. You give it a topic and some filters, it gives you a flat table of articles with source, country, language, sentiment, categories and the people and companies the API extracted from each story.
